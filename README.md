@@ -57,12 +57,12 @@ It brings together four main components:
 - Script Editor
 
 **Version:** 1.0.0  
-**Year:** 2026  
+**Year:** 2027  
 **Edition:** Free Edition
 
 For more information, visit the official repository:
 
-[M.M.A. Reports – GitHub Repository](https://github.com/MMASoftwareCompany/M.M.A.-Reports-2026)
+[M.M.A. Reports – GitHub Repository](https://github.com/MMASoftwareCompany/M.M.A.-Reports-2027)
 
 ## Development Projects
 
